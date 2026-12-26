@@ -100,11 +100,11 @@ services:
       - DB_HOST=gateway01.us-west-2.prod.aws.tidbcloud.com
       - DB_PORT=4000
       - DB_USER=3jwcaJ2ej5s6Zq5.root
-      - DB_PASSWORD=pXq5oDTve1LHueG6
+      - DB_PASSWORD=${DB_PASSWORD:?Set DB_PASSWORD in your environment}
       - DB_NAME=test
       - DB_SSL=true
       - KAFKA_BROKERS=kafka:29092
-      - JWT_SECRET=tidb-sre-assignment-secret-key-2024
+      - JWT_SECRET=${JWT_SECRET:?Set JWT_SECRET in your environment}
       - PORT=3001
     volumes:
       - ./backend:/app
@@ -134,7 +134,7 @@ services:
       - DB_HOST=gateway01.us-west-2.prod.aws.tidbcloud.com
       - DB_PORT=4000
       - DB_USER=3jwcaJ2ej5s6Zq5.root
-      - DB_PASSWORD=pXq5oDTve1LHueG6
+      - DB_PASSWORD=${DB_PASSWORD:?Set DB_PASSWORD in your environment}
       - DB_NAME=test
       - DB_SSL=true
       - KAFKA_BROKERS=kafka:29092
