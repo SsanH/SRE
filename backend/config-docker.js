@@ -20,7 +20,7 @@ module.exports = {
     clientId: 'tidb-sre-assignment'
   },
   jwt: {
-    secret: process.env.JWT_SECRET || 'tidb-sre-assignment-secret-key-2024'
+    secret: process.env.JWT_SECRET
   },
   server: {
     port: parseInt(process.env.PORT) || 3001
